@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: Se usar este software, cite com os dados abaixo.
+type: software
+title: "@killovsky/translate"
+abstract: "Tradução de texto pelo Google Translate para Node.js, com CLI e TypeScript."
+authors:
+  - alias: KillovSky
+repository-code: "https://github.com/KillovSky/Translate"
+url: "https://www.npmjs.com/package/@killovsky/translate"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-31"
